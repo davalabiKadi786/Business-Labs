@@ -1,0 +1,5 @@
+Client: We reviewed the first scope. Keep city and service category search, and make the filters work well on mobile.
+Consultant: Is availability filtering still required?
+Client: Yes, add it as a new requirement. Also include saved searches for signed-in members.
+Consultant: Saved searches were not in the agreed baseline, so I will flag them as additional scope for review.
+Client: Remove the provider photo performance work. Our hosting vendor is handling that separately.

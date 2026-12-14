@@ -1,0 +1,6 @@
+Client: Our directory website is hard for new visitors to use. We need a clearer homepage and an easier way to search local providers.
+Consultant: What would make search easier?
+Client: Search by city and service category. On phones, the filters should be easy to reach. We also want provider profile photos to load quickly.
+Consultant: Do you have a brand guide and examples of the current problem?
+Client: We can provide the logo and two example websites. We have not decided whether visitors need to filter by availability.
+Consultant: I will document that as an open question. We will check which settings already exist before estimating custom work.

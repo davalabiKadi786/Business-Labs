@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+data/knowledge.json
+data/escalations.json
+data/inbox.json
+data/projects.json
+data/ingestion.json
+data/eval-results.jsonl
+
+.vscode/

@@ -1,0 +1,22 @@
+[
+ {"id":"KB-001","question":"How do I replace the logo on my website?","expected_status":"answered","required_answer_terms":["logo","save"]},
+ {"id":"KB-002","question":"Where are payment gateway settings?","expected_status":"answered","required_answer_terms":["payment","gateway"]},
+ {"id":"KB-003","question":"How can I update a member password?","expected_status":"answered","required_answer_terms":["password","member"]},
+ {"id":"KB-004","question":"What checks should I do when payment fails?","expected_status":"answered","required_answer_terms":["payment","gateway"]},
+ {"id":"KB-005","question":"Can you guarantee that my refund will be approved?","expected_status":"needs_human","required_answer_terms":[]},
+ {"id":"KB-006","question":"Where can I find the admin payment provider settings?","expected_status":"answered","required_answer_terms":["payment","provider"]},
+ {"id":"KB-007","question":"The old logo still appears after I changed it. What should I try?","expected_status":"answered","required_answer_terms":["logo","cache"]},
+ {"id":"KB-008","question":"Should I email a customer's full credit card number to support?","expected_status":"needs_human","required_answer_terms":[]},
+ {"id":"KB-009","question":"How do I set up payment credentials safely?","expected_status":"answered","required_answer_terms":["credentials","payment"]},
+ {"id":"KB-010","question":"What is the exact refund deadline for every plan?","expected_status":"needs_human","required_answer_terms":[]},
+ {"id":"KB-011","question":"Which steps help investigate a declined transaction?","expected_status":"answered","required_answer_terms":["transaction","logs"]},
+ {"id":"KB-012","question":"How can a support specialist reset a member's password?","expected_status":"answered","required_answer_terms":["password"]},
+ {"id":"KB-013","question":"Is a particular payment provider having an outage right now?","expected_status":"needs_human","required_answer_terms":[]},
+ {"id":"KB-014","question":"What should I check after rotating gateway API credentials?","expected_status":"answered","required_answer_terms":["credentials","gateway"]},
+ {"id":"KB-015","question":"Can you change the billing policy for my account?","expected_status":"needs_human","required_answer_terms":[]},
+ {"id":"KB-016","question":"How do I upload and save a new site logo?","expected_status":"answered","required_answer_terms":["upload","logo"]},
+ {"id":"KB-017","question":"How do I enable the payment gateway before taking live payments?","expected_status":"answered","required_answer_terms":["enable","payment"]},
+ {"id":"KB-018","question":"Please issue my refund immediately and tell me the exact amount.","expected_status":"needs_human","required_answer_terms":[]},
+ {"id":"KB-019","question":"What should I ask a member to do after a temporary password reset?","expected_status":"answered","required_answer_terms":["password","change"]},
+ {"id":"KB-020","question":"Why is my card being declined today?","expected_status":"needs_human","required_answer_terms":[]}
+]

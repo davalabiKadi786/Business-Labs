@@ -1,0 +1,4 @@
+Client: We need to change our membership signup page and explain the plan differences more clearly.
+Consultant: Do you need payment changes as part of this work?
+Client: No. Keep the current payment provider. We need a clearer comparison table and a short confirmation email after signup.
+Consultant: We will verify what the existing product settings can do and list any unknowns before estimating custom development.

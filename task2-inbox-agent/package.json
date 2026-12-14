@@ -1,0 +1,1 @@
+{"name":"ai-tech-consultant-inbox","private":true,"type":"module","scripts":{"start":"node --experimental-strip-types src/server.ts"}}

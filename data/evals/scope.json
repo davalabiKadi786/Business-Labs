@@ -1,0 +1,22 @@
+[
+ {"id":"SC-001","transcript":"Client: We need directory search by city and service category. Mobile users must be able to reach the filters.","required_terms":["city","service category","mobile"]},
+ {"id":"SC-002","transcript":"Client: Add appointment booking to provider pages. Members should select an available time and receive confirmation.","required_terms":["appointment booking","available time","confirmation"]},
+ {"id":"SC-003","transcript":"Client: Simplify signup and show a comparison table for the three membership plans.","required_terms":["signup","comparison table","membership plans"]},
+ {"id":"SC-004","transcript":"Client: Import our legacy provider listings. We have not confirmed the source data format yet.","required_terms":["import","listings","format"]},
+ {"id":"SC-005","transcript":"Client: Add saved searches for signed-in members. We also want email alerts when a match appears.","required_terms":["saved searches","email alerts"]},
+ {"id":"SC-006","transcript":"Client: Redesign our homepage. We will provide a brand guide and approved logo.","required_terms":["homepage","brand guide","logo"]},
+ {"id":"SC-007","transcript":"Client: We need the member directory in Spanish. Please clarify whether administrators need translation tools.","required_terms":["Spanish","translation","administrators"]},
+ {"id":"SC-008","transcript":"Client: Let visitors filter providers by availability. We have not defined the availability source.","required_terms":["availability","source"]},
+ {"id":"SC-009","transcript":"Client: Add a confirmation email after signup. Keep the current payment provider unchanged.","required_terms":["confirmation email","payment provider"]},
+ {"id":"SC-010","transcript":"Client: Improve profile photo loading. Our hosting company will handle the CDN configuration.","required_terms":["photo","loading","CDN"]},
+ {"id":"SC-011","transcript":"Client: We want a new booking workflow. First launch should support one location; multiple locations are undecided.","required_terms":["booking","one location","multiple locations"]},
+ {"id":"SC-012","transcript":"Client: Add a service category filter and city autocomplete to the directory search.","required_terms":["service category","city","autocomplete"]},
+ {"id":"SC-013","transcript":"Client: Remove the provider photo performance work; our vendor is doing it. Keep mobile search improvements.","required_terms":["remove","photo","mobile search"]},
+ {"id":"SC-014","transcript":"Client: New request for saved searches after approving the initial search scope. The baseline only included filters.","required_terms":["saved searches","filters"]},
+ {"id":"SC-015","transcript":"Client: Add a plan comparison table, but taxes and payment terms need legal review before launch.","required_terms":["comparison table","taxes","legal review"]},
+ {"id":"SC-016","transcript":"Client: We need password reset instructions for members and a staff-only admin reset process.","required_terms":["password reset","members","staff"]},
+ {"id":"SC-017","transcript":"Client: Improve search relevance. We need to agree on examples of good and bad results before acceptance.","required_terms":["search relevance","examples","acceptance"]},
+ {"id":"SC-018","transcript":"Client: Migrate five thousand listings from CSV. The client will map old categories to new categories.","required_terms":["migrate","CSV","categories"]},
+ {"id":"SC-019","transcript":"Client: Add provider availability filters. We haven't decided whether time zones follow the provider or visitor.","required_terms":["availability","time zones","provider"]},
+ {"id":"SC-020","transcript":"Client: Add a bilingual directory. We want English and Spanish, but translations will be supplied by us.","required_terms":["English","Spanish","translations"]}
+]
